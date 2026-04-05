@@ -1,0 +1,17 @@
+name = "icy-panel"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "icy-panel-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+[vars]
+PANEL_NAME = "Icy Panel"
+
+# Setup steps:
+# 1. wrangler d1 create icy-panel-db
+#    (copy the database_id into database_id above)
+# 2. wrangler d1 execute icy-panel-db --file=schema.sql
+# 3. wrangler deploy
